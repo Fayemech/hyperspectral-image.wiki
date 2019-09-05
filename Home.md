@@ -1,0 +1,54 @@
+Welcome to the hyperspectral-image wiki!
+
+The download link for the executable file can be found here.
+
+****** reserve for the link *************
+
+
+
+For how to use it, first open it, it will look like this.
+
+<a href="https://sm.ms/image/8SxJ4Yvd7kCncPT" target="_blank"><img src="https://i.loli.net/2019/09/06/8SxJ4Yvd7kCncPT.png" ></a>
+
+
+
+Select File and then select Open to open the *.lau file you want to open.
+
+<a href="https://sm.ms/image/FKWR26jkCcEsIDl" target="_blank"><img src="https://i.loli.net/2019/09/06/FKWR26jkCcEsIDl.png" ></a>
+
+
+After it finish the loading, it will show a window like this.
+
+<a href="https://sm.ms/image/rBa2sbeNWISAoQ5" target="_blank"><img src="https://i.loli.net/2019/09/06/rBa2sbeNWISAoQ5.png" ></a>
+
+Click on any point on the above image, it will hos the wavelength information captured by the hyperspectral camera on that specific pixel.
+
+<a href="https://sm.ms/image/Tp5SbhAzVqjJdBM" target="_blank"><img src="https://i.loli.net/2019/09/06/Tp5SbhAzVqjJdBM.png" ></a>
+
+Now you can press 'w' on the keyboard, it will pop a new window, left-click on the new image and move your mouse, after you think it's enough, release your mouse, it will create a square area on the image, right-click on it and chose Crop image. it will sum all the wavelength in this square and plot the average wavelength and store it, we use this as the light spectrum in the future.
+
+<a href="https://sm.ms/image/G2wifXkI4pRlL1C" target="_blank"><img src="https://i.loli.net/2019/09/06/G2wifXkI4pRlL1C.png" ></a>
+
+<a href="https://sm.ms/image/fX9qDKsyjiPnGdx" target="_blank"><img src="https://i.loli.net/2019/09/06/fX9qDKsyjiPnGdx.png" ></a>
+
+After we have the light spectrum, now you can press 'q' on the keyboard, it will also pop a new window and you can use left-click to draw multi-line to select a Region Of Interest to analysis. After you successful selects an ROI, right-click on it and select Create mask.
+
+<a href="https://sm.ms/image/gXPdtLzMeTsJUmc" target="_blank"><img src="https://i.loli.net/2019/09/06/gXPdtLzMeTsJUmc.png" ></a>
+<a href="https://sm.ms/image/vwgYUi9l1JaWOBb" target="_blank"><img src="https://i.loli.net/2019/09/06/vwgYUi9l1JaWOBb.png" ></a>
+
+
+It will close the new window, back to the original and draw two-line, one is the average wavelength information of all pixels in the ROI, another is the normalized information with standard deviation. Repeat the ROI process, it will plot multi ROI information on the above as shown below.
+
+<a href="https://sm.ms/image/zgXhrB4bO9CPqpJ" target="_blank"><img src="https://i.loli.net/2019/09/06/zgXhrB4bO9CPqpJ.png" ></a>
+
+If you want to save the ROI information, select file then select save, it will allow you save the most recent ROI information into *.csv file.
+
+<a href="https://sm.ms/image/tOUoCFAiPJEWsxG" target="_blank"><img src="https://i.loli.net/2019/09/06/tOUoCFAiPJEWsxG.png" ></a>
+
+If you want to start with a new set of ROI, just press 'e' on the keyboard, it will clear every information but left the light spectrum information. 
+ 
+<a href="https://sm.ms/image/RM7cZh3YwyHGPVa" target="_blank"><img src="https://i.loli.net/2019/09/06/RM7cZh3YwyHGPVa.png" ></a>
+
+
+
+

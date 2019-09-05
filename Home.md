@@ -41,7 +41,7 @@ It will close the new window, back to the original and draw two-line, one is the
 
 <a href="https://sm.ms/image/zgXhrB4bO9CPqpJ" target="_blank"><img src="https://i.loli.net/2019/09/06/zgXhrB4bO9CPqpJ.png" ></a>
 
-If you want to save the ROI information, select file then select save, it will allow you save the most recent ROI information into *.csv file.
+If you want to save the ROI information, select file then select save, it will allow you save the most recent ROI information into *.csv file. The first two cols will be the coordinate information and followed by the wavelength information, it will also insert the light wavelength information in the first row with the first two cols as [-1, -1].
 
 <a href="https://sm.ms/image/tOUoCFAiPJEWsxG" target="_blank"><img src="https://i.loli.net/2019/09/06/tOUoCFAiPJEWsxG.png" ></a>
 

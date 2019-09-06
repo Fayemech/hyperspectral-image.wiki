@@ -1,6 +1,6 @@
 Welcome to the hyperspectral-image wiki!
 
-The download link for the executable file can be found here. You should download all folder, chose the folder and download button was on the top left.
+The download link for the executable file can be found here. You should download all folder.
 
 
 https://luky-my.sharepoint.com/:u:/g/personal/ryu223_uky_edu/ESzXEbVyD-VEpKEoydVlcPoBnKd-tXyo5T3GR7WbicMBDw?e=j8en0z

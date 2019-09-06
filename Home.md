@@ -37,7 +37,7 @@ After we have the light spectrum, now you can press 'q' on the keyboard, it will
 <a href="https://sm.ms/image/vwgYUi9l1JaWOBb" target="_blank"><img src="https://i.loli.net/2019/09/06/vwgYUi9l1JaWOBb.png" ></a>
 
 
-It will close the new window, back to the original and draw two-line, one is the average wavelength information of all pixels in the ROI, another is the normalized information with standard deviation. Repeat the ROI process, it will plot multi ROI information on the above as shown below.
+It will close the new window, back to the original and draw two-line, one is the average wavelength information of all pixels in the ROI, another is the normalized information with standard deviation. Repeat the ROI process, it will plot multi ROI information on the above as shown below. The color order will be red, green, blue, yellow, cyan. If it needs more than five colors, the rest of them will all use red.
 
 <a href="https://sm.ms/image/zgXhrB4bO9CPqpJ" target="_blank"><img src="https://i.loli.net/2019/09/06/zgXhrB4bO9CPqpJ.png" ></a>
 

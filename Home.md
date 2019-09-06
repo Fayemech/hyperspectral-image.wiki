@@ -3,7 +3,7 @@ Welcome to the hyperspectral-image wiki!
 The download link for the executable file can be found here.
 
 
-https://luky-my.sharepoint.com/:u:/g/personal/ryu223_uky_edu/ESzXEbVyD-VEpKEoydVlcPoBnKd-tXyo5T3GR7WbicMBDw
+https://luky-my.sharepoint.com/:u:/g/personal/ryu223_uky_edu/ESzXEbVyD-VEpKEoydVlcPoBnKd-tXyo5T3GR7WbicMBDw?e=j8en0z
 
 
 For how to use it, first open it, it will look like this.

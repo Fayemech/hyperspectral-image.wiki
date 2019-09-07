@@ -50,5 +50,29 @@ If you want to start with a new set of ROI, just press 'e' on the keyboard, it w
 <a href="https://sm.ms/image/RM7cZh3YwyHGPVa" target="_blank"><img src="https://i.loli.net/2019/09/06/RM7cZh3YwyHGPVa.png" ></a>
 
 
+*** reserve for future ues *****
+
+From here, it will talk about how to calibrate the hyperspectral camera.
+
+*****
+
+We have the color filter here, and it could be use to get the specific wavelength information to help us set the accurate 
 
 
+
+
+<a href="https://sm.ms/image/P57AQHuTg8e6Frl" target="_blank"><img src="https://i.loli.net/2019/09/07/P57AQHuTg8e6Frl.jpg" ></a>
+
+
+Put the color filter on the light pad to  
+
+<a href="https://sm.ms/image/SqjWta6CProMgxK" target="_blank"><img src="https://i.loli.net/2019/09/07/SqjWta6CProMgxK.jpg" ></a>
+
+
+What it looks like was shown below. 
+
+
+<a href="https://sm.ms/image/ygFJPr4fA7tb9YN" target="_blank"><img src="https://i.loli.net/2019/09/07/ygFJPr4fA7tb9YN.jpg" ></a>
+
+
+**** not finish *****

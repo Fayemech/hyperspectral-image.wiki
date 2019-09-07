@@ -56,23 +56,26 @@ From here, it will talk about how to calibrate the hyperspectral camera.
 
 *****
 
-We have the color filter here, and it could be use to get the specific wavelength information to help us set the accurate 
-
+We have the color filter here, and it could be used to get the specific wavelength information to help us set the accurate 
+parameter for the camera to obtain the color information we want.
 
 
 
 <a href="https://sm.ms/image/P57AQHuTg8e6Frl" target="_blank"><img src="https://i.loli.net/2019/09/07/P57AQHuTg8e6Frl.jpg" ></a>
 
 
-Put the color filter on the light pad to  
+First, put the color filter on the light pad to and adjust the camera focus on it. 
 
 <a href="https://sm.ms/image/SqjWta6CProMgxK" target="_blank"><img src="https://i.loli.net/2019/09/07/SqjWta6CProMgxK.jpg" ></a>
 
 
-What it looks like was shown below. 
+It will show on the computer look like this. 
 
 
 <a href="https://sm.ms/image/ygFJPr4fA7tb9YN" target="_blank"><img src="https://i.loli.net/2019/09/07/ygFJPr4fA7tb9YN.jpg" ></a>
 
+Now, pick any point in the shadow area and plot its wavelength information, it will look like below, because we chose the specific filter by our self, so, we will be able to know the corresponding relationship and can get a linear equation to transform the wavelength information for this camera.
+
+<a href="https://sm.ms/image/q21WR64rfos5YeN" target="_blank"><img src="https://i.loli.net/2019/09/07/q21WR64rfos5YeN.png" ></a> 
 
 **** not finish *****

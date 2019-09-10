@@ -79,3 +79,24 @@ Now, pick any point in the shadow area and plot its wavelength information, it w
 <a href="https://sm.ms/image/q21WR64rfos5YeN" target="_blank"><img src="https://i.loli.net/2019/09/07/q21WR64rfos5YeN.png" ></a> 
 
 **** not finish *****
+
+
+
+
+****result for 7 samples was here****
+
+sample 1
+<a href="https://sm.ms/image/2dxYSJznOyqavP4" target="_blank"><img src="https://i.loli.net/2019/09/11/2dxYSJznOyqavP4.png" ></a>
+sample 2
+<a href="https://sm.ms/image/VYrbgJkj4aAq13d" target="_blank"><img src="https://i.loli.net/2019/09/11/VYrbgJkj4aAq13d.png" ></a>
+sample 3
+<a href="https://sm.ms/image/GwHn2Z4mDAP5FvR" target="_blank"><img src="https://i.loli.net/2019/09/11/GwHn2Z4mDAP5FvR.png" ></a>
+sample 4
+<a href="https://sm.ms/image/oIlsOXgivKJS3LW" target="_blank"><img src="https://i.loli.net/2019/09/11/oIlsOXgivKJS3LW.png" ></a>
+sample 5
+<a href="https://sm.ms/image/eVmkO9nHPMUp35y" target="_blank"><img src="https://i.loli.net/2019/09/11/eVmkO9nHPMUp35y.png" ></a>
+sample 6
+<a href="https://sm.ms/image/5rRH6hKUoYPyx4l" target="_blank"><img src="https://i.loli.net/2019/09/11/5rRH6hKUoYPyx4l.png" ></a>
+sample 7
+<a href="https://sm.ms/image/OmXsEjG8Awk9L3z" target="_blank"><img src="https://i.loli.net/2019/09/11/OmXsEjG8Awk9L3z.png" ></a>
+

@@ -1,0 +1,1 @@
+This page will mainly talk about the image merging
